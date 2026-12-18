@@ -1,0 +1,34 @@
+{
+  "name": "doc-util",
+  "version": "0.1.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/two-lifes/docutil.git"
+  },
+  "description": "Генератор русскоязычных сайтов документации на Blume для разработки с агентами.",
+  "keywords": [
+    "documentation",
+    "blume",
+    "mdx",
+    "agents",
+    "cli",
+    "russian"
+  ],
+  "type": "module",
+  "bin": {
+    "doc-util": "bin/doc-util.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:smoke": "node scripts/smoke.js"
+  }
+}

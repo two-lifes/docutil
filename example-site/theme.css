@@ -1,0 +1,61 @@
+.blume-nav-heading {
+  font-weight: 650;
+}
+
+.blume-nav-heading svg,
+.blume-nav-link[aria-current="page"] {
+  color: var(--blume-accent);
+}
+
+.blume-nav-link[aria-current="page"] {
+  background: color-mix(in srgb, var(--blume-accent) 11%, transparent);
+}
+
+@media (min-width: 1024px) {
+  .blume-nav-heading {
+    padding-block: 0.25rem;
+    margin-bottom: 0.125rem;
+  }
+
+  li + li:has(> .blume-nav-heading) {
+    margin-top: 0.875rem;
+  }
+
+  .blume-nav-link {
+    padding-block: 0.225rem;
+  }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(128 128 128 / 42%) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgb(128 128 128 / 42%);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgb(128 128 128 / 60%);
+}
+
+[data-blume-nav-drawer] {
+  scrollbar-width: none;
+}
+
+[data-blume-nav-drawer]::-webkit-scrollbar {
+  display: none;
+}

@@ -1,0 +1,11 @@
+node_modules/
+*.tgz
+.blume/
+.blume-verify/
+dist/
+.env
+.env.local
+.env.*
+.aws/
+.agents/
+.codex/
